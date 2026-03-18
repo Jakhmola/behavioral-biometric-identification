@@ -1,0 +1,29 @@
+# Submission files
+submission.csv
+
+# Data files
+data_sample*/
+*.csv
+!requirements*.txt
+
+# Output / generated files
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lock files (LibreOffice, etc.)
+.~lock.*
